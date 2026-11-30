@@ -2,15 +2,15 @@
 <html lang="pl">
 <head>
 <meta charset="utf-8">
-<title>Ślub Kamili i Kacpra</title>
+<title>Ślub Kamili i Kacpra, Dwór Olimp</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Nasz ślub i wesele, 9 sierpnia 2026. Kościół w Turbi i Dwór Olimp w Stalowej Woli. Filmy, zdjęcia i nasz dzień godzina po godzinie.">
+<meta name="description" content="Nasz ślub w Turbi i wesele w Dworze Olimp w Stalowej Woli, 9 sierpnia 2026. Filmy, zdjęcia, kadry i plener w Baranowie Sandomierskim.">
 <meta name="theme-color" content="#070b09">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:title" content="Ślub Kamili i Kacpra">
-<meta property="og:description" content="Nasz ślub i wesele, 9 sierpnia 2026. Filmy, zdjęcia i kadry.">
+<meta property="og:description" content="Nasz ślub w Turbi i wesele w Dworze Olimp w Stalowej Woli, 9 sierpnia 2026.">
 <meta property="og:url" content="https://pawel202685.github.io/nasz-slub-kk/">
 <meta property="og:image" content="https://pawel202685.github.io/nasz-slub-kk/podglad.jpg">
 <meta property="og:image:width" content="1200">
@@ -77,6 +77,32 @@ button{font:inherit;color:inherit;cursor:pointer}
 .cyt{margin-top:clamp(32px,4.5vw,68px);padding-top:clamp(28px,3.5vw,52px);border-top:1px solid var(--line)}
 .cyt p{font:400 clamp(28px,3.6vw,46px)/1.18 var(--serif);text-wrap:balance}
 .cyt cite{display:block;margin-top:14px;font-style:normal;color:var(--soft)}
+
+/* story chapters */
+.rz>img{width:100%;height:auto;max-height:94svh;object-fit:cover}
+.rz.per{background:var(--pearl)}
+.rz.noc{background:var(--night);color:var(--light)}
+.rt{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:22px clamp(24px,4vw,64px);align-items:start}
+.rt p{font-size:clamp(17px,1.3vw,19px)}
+.rt p+p{margin-top:14px}
+.tr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:clamp(30px,4vw,60px)}
+.tr.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.tr button{display:block;padding:0;border:0;aspect-ratio:3/2;background:#151a1b;overflow:hidden;cursor:zoom-in}
+.tr img{width:100%;height:100%;object-fit:cover}
+.tr button:hover img{filter:brightness(1.08)}
+.gs{margin-top:clamp(44px,5vw,84px)}
+.gs ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(24px,3vw,48px);margin:clamp(20px,2.4vw,36px) 0 0;padding:0;list-style:none}
+.gs li{padding:clamp(20px,2.2vw,32px) 0;border-top:1px solid #cfceca}
+.gs p{font:400 clamp(21px,1.75vw,26px)/1.3 var(--serif);text-wrap:balance}
+.gs span{display:block;margin-top:10px;color:var(--soft);font-size:16px}
+.ce{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(32px,4vw,64px) clamp(20px,2.6vw,40px);margin-top:clamp(36px,4.5vw,72px)}
+.ce button{display:block;width:100%;padding:0;border:0;aspect-ratio:16/10;background:#151a1b;overflow:hidden;cursor:zoom-in}
+.ce img{width:100%;height:100%;object-fit:cover}
+.ce button:hover img{filter:brightness(1.08)}
+.ce h3{margin-top:20px}
+.ce p{margin-top:8px;color:#d9dce0}
+.rz.noc .cyt{border-color:#2c3331}
+.rz.noc .cyt cite{color:var(--dim)}
 
 /* films */
 .fi{background:var(--navy);color:var(--light)}
@@ -190,6 +216,7 @@ dialog::backdrop{background:#050706}
 .vi .lg a{text-underline-offset:4px}
 
 @media(max-width:1000px){
+.gs ul{grid-template-columns:repeat(2,minmax(0,1fr))}
 .fs{grid-template-columns:repeat(2,minmax(0,1fr))}
 .wl{grid-template-columns:repeat(4,minmax(0,1fr))}
 .go li,.sz .op{grid-template-columns:minmax(0,220px) minmax(0,1fr);column-gap:28px}
@@ -206,7 +233,11 @@ body{font-size:16px}
 .pic>img{object-position:57% 30%}
 .stop{left:3vw;height:min(76%,292px);-webkit-mask-image:linear-gradient(transparent,#000 64px);mask-image:linear-gradient(transparent,#000 64px)}
 .bt{margin-top:20px}
-.st,.fo,.dz,.go li,.go li.sz,.sz .op{grid-template-columns:minmax(0,1fr)}
+.st,.fo,.dz,.rt,.go li,.go li.sz,.sz .op{grid-template-columns:minmax(0,1fr)}
+.tr,.tr.c4{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.tr:not(.c4) button:first-child{grid-column:span 2}
+.gs ul,.ce{grid-template-columns:minmax(0,1fr)}
+.rz>img{min-height:64vw}
 .fs,.fs.fd{grid-template-columns:minmax(0,1fr)}
 .sz .op h3{margin-top:12px}
 .mo{gap:6px}
@@ -226,7 +257,7 @@ body{font-size:16px}
 
 <nav class="nav" aria-label="Strona">
 <a class="kk" href="#start" aria-label="Kamila i Kacper, początek strony">K<i></i>K</a>
-<div class="nl"><a class="d" href="#stoper">Stoper</a><a href="#filmy">Filmy</a><a href="#dzien">Nasz dzień</a><a class="d" href="#kadry">Kadry</a><a href="#zdjecia">Zdjęcia</a></div>
+<div class="nl"><a class="d" href="#my">My</a><a href="#filmy">Filmy</a><a href="#dzien">Nasz dzień</a><a class="d" href="#olimp">Dwór Olimp</a><a class="d" href="#plener">Plener</a><a class="d" href="#kadry">Kadry</a><a href="#zdjecia">Zdjęcia</a></div>
 </nav>
 
 <header class="hero">
@@ -269,6 +300,15 @@ body{font-size:16px}
 </header>
 
 <main>
+<section class="rz per" id="my">
+<img src="kadry/022.webp" width="2048" height="1152" alt="Sylwetki Kamili i Kacpra na tle nieba" loading="lazy">
+<div class="band"><div class="in">
+<div class="rt"><h2>Kamila i Kacper</h2><div><p>Zanim były obrączki, była leśna aleja, łąka i stara szklarnia, którą zarosła zieleń. Tam powstała nasza sesja narzeczeńska: dużo spacerów, dużo śmiechu i czoło przy czole.</p><p>Kacper jest strażakiem, dlatego w dniu naszego ślubu strażacy byli z nami przez cały dzień. Jechali w kolumnie pod dom Kamili, czekali na drodze do kościoła, stali w asyście przy ołtarzu i krzyżowali nad nami toporki. A pod Dworem Olimp zabrali nas podnośnikiem wysoko w górę.</p><p>To był 9 sierpnia 2026. Zebraliśmy tu filmy, zdjęcia i kadry z tego dnia, żeby móc do niego wracać razem z Wami.</p></div></div>
+<div class="tr"><button type="button" data-f="kadry/009.webp" data-w="2048" data-h="1152"><img src="kadry/009.webp" width="2048" height="1152" alt="Kamila i Kacper idą leśną aleją" loading="lazy" decoding="async"></button><button type="button" data-f="kadry/014.webp" data-w="2048" data-h="1152"><img src="kadry/014.webp" width="2048" height="1152" alt="Kamila i Kacper w zarośniętej szklarni" loading="lazy" decoding="async"></button><button type="button" data-f="kadry/026.webp" data-w="2048" data-h="1152"><img src="kadry/026.webp" width="2048" height="1152" alt="Kamila i Kacper śmieją się do siebie" loading="lazy" decoding="async"></button></div>
+<blockquote class="cyt"><p>„Są wspaniałą parą, bardzo do siebie pasują i z wyglądu, i z charakteru, doskonale się rozumieją, wspierają.”</p><cite>Mama Kamili, na naszym weselu</cite></blockquote>
+</div></div>
+</section>
+
 <section class="band" id="stoper"><div class="in">
 <div class="st">
 <figure><img src="film/ksiadz.webp" width="1600" height="668" alt="Ksiądz Łukasz przy ambonie ze stoperem w ręku" loading="lazy"><figcaption>Ksiądz Łukasz ze stoperem, kadr ze zwiastuna</figcaption></figure>
@@ -321,6 +361,33 @@ body{font-size:16px}
 <li><div><time>2:07</time><h3>Miłość</h3><p>Ostatnie zdjęcia tej nocy: świecący napis i drzewo w światełkach.</p></div><div class="mo m2"><button type="button" data-f="foto/14561.webp" data-w="2048" data-h="1365"><img src="foto/14561.webp" width="2048" height="1365" alt="Kamila i Kacper przed świecącym napisem Miłość" loading="lazy" decoding="async"></button><button type="button" data-f="foto/14771.webp" data-w="2048" data-h="1365"><img src="foto/14771.webp" width="2048" height="1365" alt="Kamila i Kacper pod drzewem ze światełkami" loading="lazy" decoding="async"></button></div></li>
 </ol>
 </div></section>
+
+<section class="rz per" id="emocje">
+<img src="kadry/237.webp" width="2048" height="1152" alt="Pocałunek po obrączkach z bliska" loading="lazy">
+<div class="band"><div class="in">
+<div class="rt"><h2>Śmiech i łzy</h2><div><p>Tego dnia czuliśmy wszystko naraz. Przy pierwszym spotkaniu był śmiech, pocałunek i łzy Kacpra. Przy błogosławieństwie wzruszenie wróciło, tym razem także u rodziców. W kościele łza spłynęła Kamili na kazaniu.</p><p>A potem były obrączki, długi pocałunek przed ołtarzem, brawa i uśmiechy, których nie dało się schować. Od tej chwili śmialiśmy się prawie bez przerwy: pod toporkami, w koszu podnośnika, na rękach strażaków, przy torcie i na parkiecie.</p><p>Najbardziej poruszyło nas to, co mówili nasi bliscy.</p></div></div>
+<div class="tr c4"><button type="button" data-f="kadry/216.webp" data-w="2048" data-h="1152"><img src="kadry/216.webp" width="2048" height="1152" alt="Kamila i Kacper śmieją się do siebie" loading="lazy" decoding="async"></button><button type="button" data-f="kadry/217.webp" data-w="2048" data-h="1152"><img src="kadry/217.webp" width="2048" height="1152" alt="Kacper ociera łzy" loading="lazy" decoding="async"></button><button type="button" data-f="kadry/240.webp" data-w="2048" data-h="1152"><img src="kadry/240.webp" width="2048" height="1152" alt="Kamila i Kacper uśmiechają się po pocałunku" loading="lazy" decoding="async"></button><button type="button" data-f="kadry/278.webp" data-w="2048" data-h="1152"><img src="kadry/278.webp" width="2048" height="1152" alt="Kamila śmieje się i tańczy" loading="lazy" decoding="async"></button></div>
+<div class="gs"><h2>Co mówili nasi bliscy</h2><ul><li><p>„Kamilę kochamy jak córkę, ona jest taka wspaniała, że nie wiem, co powiedzieć.”</p><span>Mama Kacpra</span></li><li><p>„Pokochaliśmy Kacpra tak samo jak Kamilkę. […] I żeby przyjeżdżali do nas codziennie, bez zapowiedzi, bez telefonów.”</p><span>Mama Kamili</span></li><li><p>„Kocham ich, niech się kochają jak najbardziej.”</p><span>Tata Kacpra</span></li><li><p>„Szczęścia przede wszystkim i spełnienia marzeń.”</p><span>Tata Kamili</span></li><li><p>„Bo miłość jest, jak strażacy na tym weselu, najważniejsza.”</p><span>Z życzeń</span></li><li><p>„Żyjcie długo, długo, długo i szczęśliwie, ale przede wszystkim razem.”</p><span>Z życzeń</span></li><li><p>„Mało się kłóćcie, dużo ze sobą rozmawiajcie i pamiętajcie, że zawsze możecie na nas liczyć.”</p><span>Z życzeń</span></li><li><p>„Łapcie sobie momenty w życiu, bawcie się tym życiem.”</p><span>Z życzeń</span></li><li><p>„Widać, że tu jest po prostu miłość, tak jak na tym napisie.”</p><span>Z życzeń</span></li></ul></div>
+</div></div>
+</section>
+
+<section class="rz noc" id="olimp">
+<img src="kadry/145.webp" width="2048" height="1152" alt="Dwór Olimp nocą, widok z drona" loading="lazy">
+<div class="band"><div class="in">
+<div class="rt"><h2>Nasze wesele w Dworze Olimp</h2><div><p>Na wesele zaprosiliśmy gości do Dworu Olimp w Stalowej Woli. Dla nas to najpiękniejsze miejsce na wesele w okolicy. Trudno o drugie, w którym jednego dnia można wysiąść z auta pod kurtyną wodną, unieść się podnośnikiem ponad dziedziniec, zrobić plener w ogrodzie i kroić tort na dworze w deszczu iskier.</p><p>Z góry zobaczyliśmy białe kolumny, czerwony dywan i wszystkich, którzy na nas czekali. Na dole byli już rodzice z chlebem, a potem Kacper wniósł Kamilę na jasną salę z łukowymi oknami. Tu zatańczyliśmy pierwszy taniec, w chmurze dymu i z zimnymi ogniami dookoła.</p></div></div>
+<div class="ce"><div><button type="button" data-f="foto/6043.webp" data-w="2048" data-h="1365"><img src="foto/6043.webp" width="2048" height="1365" alt="Stoły z białymi kwiatami i złotymi dodatkami" loading="lazy" decoding="async"></button><h3>Wystrój</h3><p>Do środka wchodziło się po czerwonym dywanie, przez łuk z białych kwiatów. Na stołach stały białe bukiety i złote dodatki, nad nami wisiały wielkie żyrandole, a za naszym stołem były litery K i K. Przy nakryciach czekał „Kurier Weselny”, gazetka o nas.</p></div><div><button type="button" data-f="foto/6329.webp" data-w="2048" data-h="1365"><img src="foto/6329.webp" width="2048" height="1365" alt="Słodki stół" loading="lazy" decoding="async"></button><h3>Jedzenie</h3><p>Najlepiej powiedział to jeden z gości: „Schabowy pierwsza klasa, bigos wyjątkowy, impreza udana.” Był też słodki stół z małymi deserami i owocami, kolorowe drinki, a dla nas dwa ananasy ze słomkami.</p></div><div><button type="button" data-f="kadry/130.webp" data-w="2048" data-h="1152"><img src="kadry/130.webp" width="2048" height="1152" alt="Kamila i Kacper przed świecącym sercem" loading="lazy" decoding="async"></button><h3>Plener w ogrodzie</h3><p>Na zdjęcia nie trzeba było nigdzie jechać, bo ogród jest tuż obok sali. W dzień robiliśmy je z gośćmi przy sercu z białych kwiatów, a strażacy podrzucali Kamilę wysoko nad trawą. Po zmroku serce świeciło, a w nim napis „Kocham Cię”. Świeciły też drzewo w ogrodzie i wielki napis „Miłość”.</p></div><div><button type="button" data-f="kadry/273.webp" data-w="2048" data-h="1152"><img src="kadry/273.webp" width="2048" height="1152" alt="Śmiech w deszczu iskier" loading="lazy" decoding="async"></button><h3>Tort na dworze</h3><p>Kilka minut po dwudziestej drugiej wszyscy stanęliśmy przed białymi kolumnami. Nad tortem wirowały iskry, a my tańczyliśmy wśród nich. Potem dziedziniec zamienił się w parkiet pod gołym niebem.</p></div></div>
+<blockquote class="cyt"><p>„Bo czas ucieka, wieczność czeka. Na początek mamy teraz już kilka godzin, ale wierzę, że to będzie kilkadziesiąt lat.”</p><cite>Ksiądz Łukasz, na naszym weselu</cite></blockquote>
+</div></div>
+</section>
+
+<section class="rz " id="plener">
+<img src="kadry/191.webp" width="2048" height="1152" alt="Welon na wietrze" loading="lazy">
+<div class="band"><div class="in">
+<div class="rt"><h2>Plener w Baranowie Sandomierskim</h2><div><p>4 października Kamila jeszcze raz włożyła suknię i długi welon, a Kacper czarny garnitur z muszką. Pojechaliśmy do zamku w Baranowie Sandomierskim.</p><p>Były kamienne schody, krużganki, wielkie okna i biała parasolka, a w parku fontanna, którą najpiękniej widać z góry. O zachodzie słońca schowaliśmy się razem pod welonem.</p></div></div>
+<div class="tr"><button type="button" data-f="kadry/182.webp" data-w="2048" data-h="1152"><img src="kadry/182.webp" width="2048" height="1152" alt="Kamila i Kacper na krużgankach zamku" loading="lazy" decoding="async"></button><button type="button" data-f="kadry/204.webp" data-w="2048" data-h="1152"><img src="kadry/204.webp" width="2048" height="1152" alt="Pocałunek pod welonem" loading="lazy" decoding="async"></button><button type="button" data-f="kadry/203.webp" data-w="2048" data-h="1152"><img src="kadry/203.webp" width="2048" height="1152" alt="Uśmiech Kamili pod welonem o zachodzie słońca" loading="lazy" decoding="async"></button></div>
+
+</div></div>
+</section>
 
 <section class="band ka" id="kadry">
 <div class="gl"><h2>Kadry z filmów</h2>
@@ -804,7 +871,7 @@ body{font-size:16px}
 <p>Rodzicom za błogosławieństwo i za wszystko, co było przed nim. Siostrom za czytanie i śpiew. Księdzu Łukaszowi za kazanie i stoper.</p>
 <p>Strażakom za bramę, asystę, szpaler i podnośnik. Świadkom i gościom za to, że biegli z nami do późnej nocy.</p>
 </div></div>
-<footer><span>Kamila i Kacper, 9 sierpnia 2026</span><span>Film i zdjęcia: <a href="https://lionweddings.pl" target="_blank" rel="noopener">Golden Lion Wedding Videography</a>, White Bird Studio, Paweł Stec Wedding Photography and Film</span></footer>
+<footer><span>Kamila i Kacper, 9 sierpnia 2026</span><span>Film i zdjęcia: Golden Lion, White Bird Studio, Paweł Stec</span></footer>
 </div></div>
 </section>
 
@@ -892,7 +959,7 @@ lb.addEventListener('keydown', e => { const k = {ArrowLeft: -1, ArrowRight: 1}[e
 lb.addEventListener('close', () => { if (lb.open) return; const b = lista[poz]; ls.replaceChildren(); if (b) b.focus({preventScroll: true}); });
 addEventListener('resize', () => { if (lb.open) idz(poz, true); });
 
-for (const pole of ['#dzien', '#sc', '#ga']) $(pole).addEventListener('click', e => {
+for (const pole of ['#my', '#dzien', '#emocje', '#olimp', '#plener', '#sc', '#ga']) $(pole).addEventListener('click', e => {
   const b = e.target.closest('button[data-f]');
   if (!b) return;
   const obok = $$(pole + ' button[data-f]').filter(x => !x.hidden);
